@@ -18,7 +18,7 @@ var knapsackCases = []knapsackCase{
 	{
 		name:     "assignment",
 		items:    assignmentItems,
-		capacity: assignmentCapacity,
+		capacity: capacity,
 		chosen:   []int{4, 5, 8, 10},
 	},
 	{
@@ -83,10 +83,10 @@ func TestBuildTable(t *testing.T) {
 }
 
 func TestBuildTableAssignmentValue(t *testing.T) {
-	table := buildTable(assignmentItems, assignmentCapacity)
-	checkTableShape(t, table, len(assignmentItems), assignmentCapacity)
+	table := buildTable(assignmentItems, capacity)
+	checkTableShape(t, table, len(assignmentItems), capacity)
 
-	result := table[len(assignmentItems)][assignmentCapacity]
+	result := table[len(assignmentItems)][capacity]
 	if result != 143 {
 		t.Errorf("optimal value = %d; expected: 143", result)
 	}

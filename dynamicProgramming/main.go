@@ -2,9 +2,10 @@ package main
 
 import "fmt"
 
+const capacity = 140
+
 func main() {
 	items := assignmentItems
-	capacity := assignmentCapacity
 
 	fmt.Printf("Capacidad de la mochila: %d\n\n", capacity)
 	fmt.Println("Objeto  Valor  Peso")

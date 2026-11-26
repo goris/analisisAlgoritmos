@@ -1,7 +1,5 @@
 package main
 
-const assignmentCapacity = 140
-
 // Objects 1..10 from the assignment table.
 var assignmentItems = []item{
 	{value: 79, weight: 85},
