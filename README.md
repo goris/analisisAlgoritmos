@@ -22,7 +22,10 @@ analisisAlgoritmos/
 │   ├── knapsack.go            # 0/1 knapsack: DP table and chosen items
 │   ├── items.go               # assignment objects, capacity 140
 │   ├── knapsack_test.go
-│   └── main.go
+│   ├── rope.go                # rod cutting: best value per length, pieces
+│   ├── prices.go              # assignment prices for lengths 1..11
+│   ├── rope_test.go
+│   └── main.go                # prints both problems
 ├── expoBySqr/
 │   ├── expoBySqr.go
 │   └── expoBySqr_test.go
