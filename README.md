@@ -18,6 +18,11 @@ analisisAlgoritmos/
 ├── Makefile
 ├── pyproject.toml             # Python dependencies for the notebooks
 ├── uv.lock                    # exact versions, managed by uv
+├── dynamicProgramming/
+│   ├── knapsack.go            # 0/1 knapsack: DP table and chosen items
+│   ├── items.go               # assignment objects, capacity 140
+│   ├── knapsack_test.go
+│   └── main.go
 ├── expoBySqr/
 │   ├── expoBySqr.go
 │   └── expoBySqr_test.go
