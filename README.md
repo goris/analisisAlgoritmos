@@ -25,7 +25,10 @@ analisisAlgoritmos/
 │   ├── rope.go                # rod cutting: best value per length, pieces
 │   ├── prices.go              # assignment prices for lengths 1..11
 │   ├── rope_test.go
-│   └── main.go                # prints both problems
+│   ├── matrixChain.go         # matrix chain order: m/s tables, parentheses
+│   ├── dimensions.go          # assignment dimensions p = 5..6
+│   ├── matrixChain_test.go
+│   └── main.go                # prints the three problems
 ├── expoBySqr/
 │   ├── expoBySqr.go
 │   └── expoBySqr_test.go
