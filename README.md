@@ -18,6 +18,17 @@ analisisAlgoritmos/
 ├── Makefile
 ├── pyproject.toml             # Python dependencies for the notebooks
 ├── uv.lock                    # exact versions, managed by uv
+├── dynamicProgramming/
+│   ├── knapsack.go            # 0/1 knapsack: DP table and chosen items
+│   ├── items.go               # assignment objects, capacity 140
+│   ├── knapsack_test.go
+│   ├── rope.go                # rod cutting: best value per length, pieces
+│   ├── prices.go              # assignment prices for lengths 1..11
+│   ├── rope_test.go
+│   ├── matrixChain.go         # matrix chain order: m/s tables, parentheses
+│   ├── dimensions.go          # assignment dimensions p = 5..6
+│   ├── matrixChain_test.go
+│   └── main.go                # prints the three problems
 ├── expoBySqr/
 │   ├── expoBySqr.go
 │   └── expoBySqr_test.go
